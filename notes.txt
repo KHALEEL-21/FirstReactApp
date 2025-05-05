@@ -1,0 +1,23 @@
+notes:
+should be responsive to all screens.
+dark and light and theme changes during the color of the primary color should be handled
+need to add education qualification
+need to add my skills
+need to add my resume
+need to add my projects from github with cards with thumnail
+need animation in my web for cards 
+need a button to view full screen with play icon to show whole web portfolio
+side scrolllbar in very unidque and should be some different to view.
+my certifications.
+my exploring activities in social media.
+my communicaiton activiiteis with client and new peorples with easy commu;nicaiton to add.
+need to add my intro video in some place to look godd in ui
+hightlight with react top featrues and hooks used in portfolio
+if want to change cursor style give one button to check
+glassy ui.
+need to add contact form.
+how many watched my portfoion one eye icon with numbers.
+need to add user message to show in bottom how my portfolio their by name only with commesnts.
+
+
+final make it dynamic with form fill tis portfolio should be build like need a dynamic code.

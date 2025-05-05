@@ -1,6 +1,7 @@
 import './HeroSection.scss';
 import { FaGithub, FaLinkedin, FaWhatsapp } from 'react-icons/fa';
-import myProfilePhoto from '../assets/ks-2.png'; // Correct import path
+import myProfilePhoto from '../assets/ks-2.png'; 
+import { useTranslation } from 'react-i18next';
 
 function HeroSection() {
   return (

@@ -15,7 +15,7 @@ function ColorPicker() {
   return (
     <div className="color-picker-wrapper">
       <button className="palette-icon-button" onClick={togglePalette} title="Choose Theme Color">
-        <IoColorPaletteSharp size={22} />
+        <IoColorPaletteSharp size={22} color='rgb(31, 30, 30)' />
       </button>
 
       {showPalette && (

@@ -6,8 +6,8 @@ function ThemeToggle() {
 
   return (
     <button onClick={() => setDarkMode(!darkMode)} className='themeButtonStyles'>
-      {darkMode ?  <span className='sun-icon'>🌞</span> : 
-      <span className='moon-icon'>🌙</span>
+      {darkMode ?  <span className='sun-icon' title='LightMode'>🌞</span> : 
+      <span className='moon-icon' title='DarkMode'>🌙</span>
       }
     </button>
   );
