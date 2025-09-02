@@ -115,3 +115,54 @@
     }
   }
 }
+
+.skills-tab {
+  padding: 4rem 2rem;
+  background: var(--bg-gradient);
+  color: var(--text-color);
+
+  .section-title {
+    color: var(--primary-color);
+    text-shadow: 0 0 10px var(--primary-color);
+  }
+
+  .skills-group {
+    background: var(--card-bg);
+    border: 1px solid rgba(255, 255, 255, 0.1);
+
+    &:hover {
+      background: var(--card-hover-bg);
+    }
+
+    h3 {
+      color: var(--primary-color);
+    }
+
+    .skill-item {
+      background: var(--card-bg);
+      color: var(--text-color);
+
+      &:hover {
+        background: var(--card-hover-bg);
+        box-shadow: 0 0 15px var(--primary-color);
+      }
+
+      small {
+        color: var(--muted-color);
+      }
+    }
+
+    &.creative .skill-item {
+      border: 1px solid var(--primary-color);
+      box-shadow: 0 0 15px var(--primary-color);
+    }
+
+    .social-icons svg {
+      color: var(--secondary-color);
+
+      &:hover {
+        color: var(--text-color);
+      }
+    }
+  }
+}
