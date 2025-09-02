@@ -42,7 +42,7 @@ function MySkillsTab() {
           <div className="skills-icons">
             <div className="skill-item"><FaNodeJs /> <span>Node.js</span></div>
             <div className="skill-item"><FaPhp /> <span>PHP (Core)</span></div>
-            <div className="skill-item"><FaDatabase /> <span>SQL</span></div>
+            {/* <div className="skill-item"><FaDatabase /> <span>SQL</span></div> */}
             <div className="skill-item"><SiMongodb /> <span>MongoDB</span></div>
           </div>
         </div>
@@ -91,81 +91,3 @@ function MySkillsTab() {
 }
 
 export default MySkillsTab;
-
-
-// import React, { useEffect, useState } from 'react';
-// import './MySkillsTab.scss';
-// import {
-//   FaHtml5,
-//   FaCss3Alt,
-//   FaJs,
-//   FaReact,
-//   FaNodeJs,
-//   FaPhp,
-//   FaSass,
-// } from 'react-icons/fa';
-// import { SiTypescript, SiNextdotjs, SiExpress, SiMongodb, SiMysql } from 'react-icons/si';
-// import { TbSql } from 'react-icons/tb';
-
-// const MySkillsTab = () => {
-//   const [reactExp, setReactExp] = useState('');
-
-//   useEffect(() => {
-//     const startYear = 2023;
-//     const currentYear = new Date().getFullYear();
-//     const months = (currentYear - startYear) * 12 + new Date().getMonth() + 1;
-//     const years = Math.floor(months / 12);
-//     const remainingMonths = months % 12;
-//     setReactExp(`${years} year${years > 1 ? 's' : ''}${remainingMonths > 0 ? ` ${remainingMonths} months` : ''}`);
-//   }, []);
-
-//   return (
-//     <div className="skills-section">
-//       <h2 className="skills-heading">My Skills</h2>
-//       <div className="skills-grid">
-//         <div className="skills-group">
-//           <h3>Frontend</h3>
-//           <div className="skills-icons">
-//             <div className="skill-item"><FaHtml5 /> <span>HTML5</span></div>
-//             <div className="skill-item"><FaCss3Alt /> <span>CSS3</span></div>
-//             <div className="skill-item"><FaSass /> <span>SCSS</span></div>
-//             <div className="skill-item"><FaJs /> <span>JavaScript</span></div>
-//             <div className="skill-item"><SiTypescript /> <span>TypeScript</span></div>
-//             <div className="skill-item"><FaReact /> <span>React.js<br /><small>{reactExp}</small></span></div>
-//             <div className="skill-item"><FaReact /> <span>React Native</span></div>
-//           </div>
-//         </div>
-
-//         <div className="skills-group">
-//           <h3>Backend & Database</h3>
-//           <div className="skills-icons">
-//             <div className="skill-item"><FaNodeJs /> <span>Node.js</span></div>
-//             <div className="skill-item"><SiExpress /> <span>Express.js</span></div>
-//             <div className="skill-item"><SiMongodb /> <span>MongoDB</span></div>
-//             <div className="skill-item"><TbSql /> <span>SQL</span></div>
-//             <div className="skill-item"><SiMysql /> <span>MySQL</span></div>
-//             <div className="skill-item"><FaPhp /> <span>PHP</span></div>
-//           </div>
-//         </div>
-
-//         <div className="skills-group">
-//           <h3>Upcoming</h3>
-//           <div className="skills-icons">
-//             <div className="skill-item"><SiNextdotjs /> <span>Next.js</span></div>
-//           </div>
-//         </div>
-
-//         <div className="skills-group">
-//           <h3>Soft & Creative</h3>
-//           <div className="skills-icons">
-//             <div className="skill-item emoji">✍️ <span>Content Writing</span></div>
-//             <div className="skill-item emoji">📊 <span>Data Visualization</span></div>
-//             <div className="skill-item emoji">📱 <span>Social Media Strategy</span></div>
-//           </div>
-//         </div>
-//       </div>
-//     </div>
-//   );
-// };
-
-// export default MySkillsTab;

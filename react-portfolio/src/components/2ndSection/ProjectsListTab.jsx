@@ -6,21 +6,28 @@ const projects = [
     title: 'Advanced PowerBI-like React Data Visualization (Ongoing)',
     description:
       'A full-stack product with dashboard creation, resizable charts, sidebar config, and drag-drop grid layout. Developed full UI in React.',
-    tech: ['React.js', 'MUI', 'Nivo', 'Resizable Grid', 'Chart.js'],
+    tech: ['React.js', 'MUI', 'Nivo', 'Echarts', 'Chart.js', 'Bootstrap', 'Mobile Responsive', 'Firebase', 'Client Presentation', 'Unit-Testing',  'Advanced Features - AI ChatBOT', 'API Integration', 'Agents Development (with Kafka - Producer, Consumer, AgentsPooling)' ],
     year: '2025'
   },
   {
-    title: 'Personal Portfolio (Static Web)',
+    title: 'Tomato - Food Ordering Web (MERN stack)',
     description:
-      'Portfolio site with HTML, CSS, JavaScript showcasing projects and skills with responsive layout and interactivity.',
-    tech: ['HTML', 'CSS', 'JavaScript'],
+      'Multi-page application (MPA) using for Food Ordering to delivery addressing and payments.',
+    tech: ['React.js', 'MongoDB', 'scss', 'Node.js', 'Express.js', 'REST API', 'JWT Authentication', 'Socket.IO'],
+    year: '2025'
+  },
+  {
+    title: 'Personal Portfolio (Dynamic Web)',
+    description:
+      'Portfolio site with React, JavaScript showcasing projects and skills with responsive layout and interactivity with theme support.',
+    tech: ['React.js', 'HTML', 'SCSS', 'JavaScript'],
     year: '2023'
   },
   {
     title: 'Hospital Management System',
     description:
       'Multi-page application (MPA) using PHP and MySQL for hospital data, appointments, and patient records.',
-    tech: ['PHP', 'MySQL', 'Bootstrap'],
+    tech: ['PHP', 'MySQL', 'Bootstrap', 'JavaScript'],
     year: '2022'
   },
   {

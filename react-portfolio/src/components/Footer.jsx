@@ -8,11 +8,14 @@ import {
   FaInstagram,
   FaEnvelope
 } from 'react-icons/fa';
+import { useTranslation } from 'react-i18next';
 
 function Footer() {
+  const { t } = useTranslation();
+
   return (
     <footer className="footer">
-      <p className="footer-text">Connect with me</p>
+      <p className="footer-text">{t("footer.connect")}</p>
       <div className="social-icons">
         <a href="https://in.linkedin.com/in/khaleelullah-sheriff-k-947b62245" target='blank' aria-label="LinkedIn"><FaLinkedin /></a>
         <a href="https://github.com/KHALEEL-21" target='blank' aria-label="GitHub"><FaGithub /></a>
@@ -22,7 +25,7 @@ function Footer() {
         <a href="mailto:kkhaleel.dev@gmail.com" target='blank' aria-label="Email"><FaEnvelope /></a>
       </div>
       <p className="copyright">
-        &copy; {new Date().getFullYear()} Khaleelullah Sheriff. All rights reserved.
+        &copy; {new Date().getFullYear()} Khaleelullah Sheriff. {t("footer.rights")}
       </p>
     </footer>
   );

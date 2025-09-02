@@ -1,17 +1,25 @@
 import './LanguagePicker.scss';
 import { FaLanguage } from "react-icons/fa6";
 import { useState } from "react";
+import i18n from 'i18next';
 
 const LanguagePicker = () => {
-  const [open, setOpen] = useState(false); // toggle dropdown open/close
-  const [selectedLanguage, setSelectedLanguage] = useState('English'); // store selected language
+  const [open, setOpen] = useState(false);
+  const [selectedLanguage, setSelectedLanguage] = useState('English');
 
-  const languages = ['English', 'Español', 'Français', 'Deutsch'];
+  const languages = [
+    { code: 'en', label: 'English' },
+    { code: 'ta', label: 'தமிழ்' },
+    { code: 'te', label: 'తెలుగు' },
+    { code: 'ml', label: 'മലയാളം' },
+    { code: 'es', label: 'Español' },
+    { code: 'ar', label: 'العربية' },
+  ];
 
-  const handleLanguageSelect = (language) => {
-    setSelectedLanguage(language);
-    setOpen(false); // close dropdown after selecting
-    console.log("Selected language:", language);
+  const handleLanguageSelect = (lang) => {
+    setSelectedLanguage(lang.label);
+    i18n.changeLanguage(lang.code); // 👈 switch language
+    setOpen(false);
   };
 
   return (
@@ -28,11 +36,11 @@ const LanguagePicker = () => {
         <div className="language-options">
           {languages.map((lang) => (
             <div 
-              key={lang}
-              className={`language-option ${selectedLanguage === lang ? 'active' : ''}`}
+              key={lang.code}
+              className={`language-option ${selectedLanguage === lang.label ? 'active' : ''}`}
               onClick={() => handleLanguageSelect(lang)}
             >
-              {lang}
+              {lang.label}
             </div>
           ))}
         </div>
